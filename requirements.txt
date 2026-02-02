@@ -1,0 +1,10 @@
+python-socketio>=5.10.0
+python-dotenv>=1.0.0
+aioconsole>=0.6.2
+aiohttp>=3.9.0
+requests>=2.31.0
+websocket-client>=1.6.0
+colorama>=0.4.6
+
+# Install Kotak Neo API SDK separately with:
+# pip install "git+https://github.com/Kotak-Neo/kotak-neo-api.git#egg=neo_api_client"
